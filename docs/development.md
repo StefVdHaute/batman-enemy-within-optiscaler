@@ -3,6 +3,7 @@
 | Path | Content |
 |---|---|
 | `src/batman2.c`, `src/*.hlsl` | The game side: finds the passes of the game, adds jitter, collects color, depth and motion |
+| `src/shader.c` | Recognises the shaders of the game by their instructions, and adds the motion output to the prepass shaders |
 | `src/upscaler.c` | The OptiScaler side: DLSS (NGX) calls, independent of the game |
 | `src/plugin.c`, `src/hook.c` | Plugin entry point, import and vtable patches, log |
 | `OptiScaler.ini` | Settings for the release |

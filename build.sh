@@ -16,11 +16,10 @@ shader() {
     echo "};"
   } >> build/hlsl/shaders.h
 }
-shader prepass_opaque src/prepass.hlsl opaque
-shader prepass_const_alpha src/prepass.hlsl const_alpha
-shader prepass_tex_alpha src/prepass.hlsl tex_alpha
 shader upscale_prepare src/upscale.hlsl prepare
 shader upscale_finish src/upscale.hlsl finish
+shader upscale_reduce src/upscale.hlsl reduce
+shader upscale_smooth src/upscale.hlsl smooth
 
 x86_64-w64-mingw32-gcc -std=gnu11 -O2 -s -Wall -Wextra -Werror=implicit-function-declaration -static -shared \
   -DVERSION="\"$version\"" -Ibuild/hlsl -o build/release/plugins/batman2.asi src/*.c ${MINGW_LDFLAGS:-} -ldxguid
