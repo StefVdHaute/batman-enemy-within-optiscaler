@@ -104,3 +104,5 @@ MIT, see [LICENSE](LICENSE). This repository contains only the plugin and its se
 This project is not affiliated with Telltale, Warner Bros., DC, AMD, NVIDIA or OptiScaler.
 
 To build it, see [docs/development.md](https://github.com/StefVdHaute/batman-enemy-within-optiscaler/blob/main/docs/development.md).
+
+Written with the help of AI.
